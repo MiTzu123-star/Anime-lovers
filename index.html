@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Lovers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: #fff;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-bottom: 2px solid #e94560;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #e94560;
+            text-shadow: 0 0 10px rgba(233, 69, 96, 0.5);
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.1em;
+            color: #ccc;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.8em;
+            margin-bottom: 30px;
+            color: #e94560;
+        }
+
+        .anime-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .anime-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 25px;
+            border: 1px solid rgba(233, 69, 96, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .anime-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(233, 69, 96, 0.2);
+        }
+
+        .anime-card h3 {
+            font-size: 1.3em;
+            color: #e94560;
+            margin-bottom: 10px;
+        }
+
+        .anime-card .genre {
+            display: inline-block;
+            background: rgba(233, 69, 96, 0.2);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-bottom: 10px;
+            color: #e94560;
+        }
+
+        .anime-card p {
+            color: #bbb;
+            line-height: 1.6;
+        }
+
+        .anime-card .rating {
+            margin-top: 12px;
+            font-size: 1.1em;
+            color: #ffd700;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.3);
+            border-top: 2px solid #e94560;
+            margin-top: 40px;
+        }
+
+        footer p {
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Anime Lovers</h1>
+        <p>Kumpulan anime favorit untuk para pecinta anime sejati</p>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Anime Rekomendasi</h2>
+        <div class="anime-grid">
+            <div class="anime-card">
+                <h3>Attack on Titan</h3>
+                <span class="genre">Action / Dark Fantasy</span>
+                <p>Umat manusia berjuang melawan Titan raksasa yang mengancam kelangsungan hidup mereka di balik tembok raksasa.</p>
+                <div class="rating">&#11088; 9.0 / 10</div>
+            </div>
+
+            <div class="anime-card">
+                <h3>Demon Slayer</h3>
+                <span class="genre">Action / Supernatural</span>
+                <p>Tanjiro Kamado bertekad membalaskan keluarganya dan menyembuhkan adiknya yang berubah menjadi iblis.</p>
+                <div class="rating">&#11088; 8.7 / 10</div>
+            </div>
+
+            <div class="anime-card">
+                <h3>One Piece</h3>
+                <span class="genre">Adventure / Comedy</span>
+                <p>Monkey D. Luffy berlayar mencari harta karun legendaris One Piece untuk menjadi Raja Bajak Laut.</p>
+                <div class="rating">&#11088; 9.2 / 10</div>
+            </div>
+
+            <div class="anime-card">
+                <h3>Jujutsu Kaisen</h3>
+                <span class="genre">Action / Supernatural</span>
+                <p>Yuji Itadori bergabung dengan organisasi penyihir untuk melawan kutukan jahat setelah menelan jari Sukuna.</p>
+                <div class="rating">&#11088; 8.8 / 10</div>
+            </div>
+
+            <div class="anime-card">
+                <h3>Naruto Shippuden</h3>
+                <span class="genre">Action / Adventure</span>
+                <p>Naruto Uzumaki berjuang untuk menjadi Hokage dan membawa sahabatnya Sasuke kembali ke desa.</p>
+                <div class="rating">&#11088; 8.6 / 10</div>
+            </div>
+
+            <div class="anime-card">
+                <h3>Your Name</h3>
+                <span class="genre">Romance / Fantasy</span>
+                <p>Dua remaja yang belum pernah bertemu saling bertukar tubuh secara misterius dan berusaha menemukan satu sama lain.</p>
+                <div class="rating">&#11088; 9.1 / 10</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Anime Lovers. Dibuat dengan &#10084; untuk para wibu sejati.</p>
+    </footer>
+</body>
+</html>
